@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="100%" height="100%">
+  <defs>
+    <linearGradient id="helixGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9aa3b0" />
+      <stop offset="50%" stop-color="#f4f4f5" />
+      <stop offset="100%" stop-color="#8fad96" />
+    </linearGradient>
+    <linearGradient id="helixGrad2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#cbb89a" />
+      <stop offset="50%" stop-color="#c8ccd4" />
+      <stop offset="100%" stop-color="#9aa3b0" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f4f4f5" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
+    </radialGradient>
+    <filter id="blurFilter" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="220" rx="16" fill="#09090b" stroke="rgba(244, 244, 245, 0.12)" stroke-width="1.5" />
+  <circle cx="400" cy="110" r="160" fill="url(#glow)" />
+
+  <!-- Orbit Background Curves -->
+  <ellipse cx="400" cy="110" rx="350" ry="70" fill="none" stroke="rgba(244, 244, 245, 0.04)" stroke-width="1" stroke-dasharray="4 6" />
+  <ellipse cx="400" cy="110" rx="260" ry="50" fill="none" stroke="rgba(244, 244, 245, 0.06)" stroke-width="1" />
+
+  <!-- Helix DNA Glyph on Left -->
+  <g transform="translate(68, 46)">
+    <!-- Glow behind glyph -->
+    <circle cx="64" cy="64" r="42" fill="#8fad96" opacity="0.12" filter="url(#blurFilter)" />
+    <!-- Rounded icon tile -->
+    <rect width="128" height="128" rx="28" fill="#121214" stroke="rgba(244, 244, 245, 0.14)" stroke-width="1.5" />
+    
+    <!-- Strands -->
+    <path d="M44 26 C72 44, 72 84, 84 102" fill="none" stroke="url(#helixGrad1)" stroke-width="4.5" stroke-linecap="round" />
+    <path d="M84 26 C56 44, 56 84, 44 102" fill="none" stroke="url(#helixGrad2)" stroke-width="4.5" stroke-linecap="round" opacity="0.65" />
+    
+    <!-- Cross rungs -->
+    <line x1="50" y1="46" x2="78" y2="46" stroke="#f4f4f5" stroke-width="2.5" stroke-linecap="round" opacity="0.5" />
+    <line x1="56" y1="64" x2="72" y2="64" stroke="#f4f4f5" stroke-width="2.5" stroke-linecap="round" opacity="0.8" />
+    <line x1="50" y1="82" x2="78" y2="82" stroke="#f4f4f5" stroke-width="2.5" stroke-linecap="round" opacity="0.5" />
+
+    <!-- Nodes -->
+    <circle cx="64" cy="46" r="3.5" fill="#f4f4f5" />
+    <circle cx="64" cy="64" r="4" fill="#8fad96" />
+    <circle cx="64" cy="82" r="3.5" fill="#cbb89a" />
+  </g>
+
+  <!-- Typography -->
+  <g transform="translate(228, 0)">
+    <!-- Badge -->
+    <rect x="0" y="52" width="176" height="22" rx="11" fill="#18181b" stroke="rgba(244, 244, 245, 0.12)" stroke-width="1" />
+    <circle cx="12" cy="63" r="3.5" fill="#8fad96" />
+    <text x="24" y="66.5" fill="#9aa3b0" font-family="'IBM Plex Mono', monospace, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.5">AUTONOMOUS OPERATOR</text>
+
+    <!-- Brand Title -->
+    <text x="0" y="118" fill="#f4f4f5" font-family="'Instrument Serif', Georgia, serif" font-size="52" font-weight="500" letter-spacing="-1">H E L I X</text>
+
+    <!-- Tagline -->
+    <text x="0" y="148" fill="#9aa3b0" font-family="'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14.5" font-weight="400" letter-spacing="0.2">
+      Autonomous Workflow Orchestrator &amp; AI Agent Swarm Platform
+    </text>
+
+    <!-- Sub-tagline -->
+    <text x="0" y="170" fill="#60606a" font-family="'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="400">
+      Multi-agent collaboration • Human checkpoints • Self-healing ops • Real-time tools
+    </text>
+  </g>
+</svg>
