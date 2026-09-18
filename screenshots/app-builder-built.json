@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Helix",
+      "hasCanvas": false,
+      "bodyTextLen": 915,
+      "bodyTextHash": "f4d7742a4f9c9bc5d88785ce9aa28332c2dc1d0fab137b52a7c84d31274ce78c",
+      "bodyTextPrefix": "Helix Brief Missions Roster Guards 0 live/11 operators AUTONOMOU",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Helix",
+      "hasCanvas": false,
+      "bodyTextLen": 895,
+      "bodyTextHash": "5ff98173e9854fd5b48ada08583c657574822e5515ae3b8dabcdad9b766a1c3e",
+      "bodyTextPrefix": "Helix AUTONOMOUS OPERATOR Brief the swarm. It runs the company m",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
